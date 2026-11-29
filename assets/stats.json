@@ -1,13 +1,13 @@
 {
  "tools": {
   "ai": {
-   "date": "2026-11-27",
-   "downloads": 31,
-   "file": "Blazma-AI-Setup-0.2.2.exe",
+   "date": "2026-11-28",
+   "downloads": 63,
+   "file": "Blazma-AI-Setup-1.0.1.exe",
    "hasRelease": true,
    "repo": "blazma-ai",
-   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v0.2.2/Blazma-AI-Setup-0.2.2.exe",
-   "version": "v0.2.2"
+   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.0.1/Blazma-AI-Setup-1.0.1.exe",
+   "version": "v1.0.1"
   },
   "animation": {
    "date": "2026-11-19",
