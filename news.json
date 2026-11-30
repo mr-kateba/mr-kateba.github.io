@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-11-28",
+  "ar": "Blazma AI 1.0 صدر وآخر تحديث له 1.0.1: واجهة جديدة، وصفحة المحركات، والبحث بـ Ctrl+K، وتنبيه لما الذاكرة ما تكفي.",
+  "en": "Blazma AI 1.0 is out, now at 1.0.1: a new look, the engines page, Ctrl+K search, and a warning when memory runs short.",
+  "url": "https://mr-kateba.github.io/ai"
+ },
+ {
+  "date": "2026-11-25",
+  "ar": "Blazma Tweak 0.2.0: 100 تحسين لويندوز، وفحص للجهاز يقترح المناسب، وكل تحسين يتراجع عنه بضغطة.",
+  "en": "Blazma Tweak 0.2.0: 100 Windows tweaks, a PC scan that suggests the right ones, and one-click undo for each.",
+  "url": "https://mr-kateba.github.io/tweak"
+ },
+ {
+  "date": "2026-11-20",
+  "ar": "Blazma Get 1.3.1 وBlazma Boost 26.11.20 صدروا.",
+  "en": "Blazma Get 1.3.1 and Blazma Boost 26.11.20 are out.",
+  "url": "https://mr-kateba.github.io/get"
+ },
+ {
+  "date": "2026-11-19",
+  "ar": "Blazma Animation 1.0.1 صدر.",
+  "en": "Blazma Animation 1.0.1 is out.",
+  "url": "https://mr-kateba.github.io/animation"
+ }
+]
