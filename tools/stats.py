@@ -1,4 +1,4 @@
-"""Rebuild assets/stats.json from the GitHub releases of every Blazma tool.
+"""Rebuild assets/stats.json from the GitHub releases of every Nakhla tool.
 
 Run by .github/workflows/stats.yml every day (and by hand: python tools/stats.py).
 For each tool: latest version, total downloads over all releases, and the best direct
