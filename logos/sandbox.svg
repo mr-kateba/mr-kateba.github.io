@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
-  <defs>
-    <linearGradient id="blazma" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFB300"/>
-      <stop offset="1" stop-color="#FF3D00"/>
-    </linearGradient>
-  </defs>
-  <path d="M 50,3 L 91,26.5 L 91,73.5 L 50,97 L 9,73.5 L 9,26.5 Z" fill="url(#blazma)"/>
-  <path d="M50,24 L72,36 L72,62 L50,74 L28,62 L28,36 Z M28,36 L50,48 L72,36 M50,48 L50,74" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" fill="#1C1C1F"/><rect width="34" height="3" fill="#F5C518"/><path d="M17 8l8 4.5v9L17 26l-8-4.5v-9zM9 12.5l8 4.5 8-4.5M17 17v9" fill="none" stroke="#F3F3F0" stroke-width="2"/></svg>

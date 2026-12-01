@@ -3,97 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>kateba — أدوات بلازما واستوديو نخلة</title>
-<meta name="description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر من تطوير kateba: Blazma Boost وGet وCyber وSandbox وAI وAnimation وCrosshair وnt، وألعاب استوديو نخلة.">
+<title>نخلة — أدوات ويندوز عربية مجانية</title>
+<meta name="description" content="نخلة: عائلة أدوات ويندوز عربية مجانية ومفتوحة المصدر من kateba. Nakhla Boost وTweak وGet وCyber وSandbox وAI وAnimation وCrosshair وNT، ولانشر واحد يثبّتها كلها.">
 <meta name="author" content="kateba (mr-kateba)">
-<meta name="theme-color" content="#04130b">
+<meta name="theme-color" content="#0B0B0C">
 <link rel="canonical" href="https://mr-kateba.github.io/">
-<link rel="icon" href="assets/icon.svg?v=1" type="image/svg+xml">
-<link rel="icon" href="assets/icon-192.png?v=1" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/icon-192.png?v=1">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png?v=2" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-192.png?v=2">
+<link rel="manifest" href="manifest.webmanifest?v=2">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="أدوات بلازما">
-<meta property="og:title" content="kateba — أدوات بلازما واستوديو نخلة">
+<meta property="og:site_name" content="نخلة · Nakhla">
+<meta property="og:title" content="نخلة — أدوات ويندوز عربية مجانية">
 <meta property="og:description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر، بدون حسابات وبدون تتبع.">
 <meta property="og:url" content="https://mr-kateba.github.io/">
-<meta property="og:image" content="https://mr-kateba.github.io/assets/og.png?v=1">
+<meta property="og:image" content="https://mr-kateba.github.io/assets/og-nakhla.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="kateba — أدوات بلازما واستوديو نخلة">
+<meta name="twitter:title" content="نخلة — أدوات ويندوز عربية مجانية">
 <meta name="twitter:description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر، بدون حسابات وبدون تتبع.">
-<meta name="twitter:image" content="https://mr-kateba.github.io/assets/og.png?v=1">
-<link rel="stylesheet" href="assets/site.css?v=202611252110">
+<meta name="twitter:image" content="https://mr-kateba.github.io/assets/og-nakhla.png">
+<link rel="preload" href="assets/fonts/readex-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=202612012000">
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <a class="brand" href="#top"><img src="assets/cat.webp" alt=""><span>kateba</span></a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top" aria-label="Nakhla">
+    <img src="logos/nakhla.svg?v=2" alt="">
+    <span class="wm"><b data-i18n="brand"></b><small>NAKHLA</small></span>
+  </a>
   <nav class="links">
     <a href="#tools" data-i18n="nav.tools"></a>
-    <a href="#games" data-i18n="nav.games"></a>
+    <a href="#launcher" data-i18n="nav.launcher"></a>
     <a href="#about" data-i18n="nav.about"></a>
   </nav>
-  <button class="lang" id="lang" type="button">English</button>
+  <button class="lang" id="lang" type="button"></button>
 </header>
 
 <main>
-  <!-- 1. the Nakhla wallpaper, untouched, as the opening screen -->
   <section class="hero" id="top">
-    <div class="hero-img" role="img" aria-label="Nakhla — kateba"></div>
-    <div class="hero-foot reveal">
-      <p class="tagline" data-i18n="hero"></p>
-      <div class="hero-cta">
-        <a class="btn solid" href="#tools" data-i18n="cta.tools"></a>
-        <a class="btn ghost" href="https://github.com/mr-kateba" target="_blank" rel="noopener"><bdi>GitHub</bdi></a>
+    <div class="hero-text">
+      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="lead" data-i18n="hero.lead"></p>
+      <div class="cta">
+        <a class="btn primary" id="get-launcher" href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest" target="_blank" rel="noopener"></a>
+        <a class="btn" href="#tools" data-i18n="hero.browse"></a>
       </div>
     </div>
-    <a class="scroll" href="#tools" aria-label="tools"><span></span></a>
+    <dl class="facts" id="facts"></dl>
   </section>
 
-  <!-- 2. tools -->
   <section class="sec" id="tools">
-    <div class="sec-head reveal">
-      <p class="kicker"><span class="dot"></span><span data-i18n="tools.kicker"></span></p>
+    <header class="sec-head">
+      <span class="num">01</span>
       <h2 data-i18n="tools.title"></h2>
-      <div class="facts" id="facts"></div>
-    </div>
-    <div class="featured reveal" id="feature"></div>
+      <p data-i18n="tools.sub"></p>
+    </header>
+    <div class="featured" id="featured"></div>
     <ol class="index" id="index"></ol>
   </section>
 
-  <!-- 3. Nakhla Studio -->
-  <section class="sec studio" id="games">
-    <div class="studio-inner reveal">
-      <img class="studio-mark" src="assets/nakhla.svg" alt="">
-      <p class="kicker"><span class="dot"></span><span data-i18n="games.kicker"></span></p>
-      <h2 data-i18n="games.title"></h2>
-      <p class="studio-text" data-i18n="games.text"></p>
-      <ul class="games" id="games-list"></ul>
+  <section class="sec launcher" id="launcher">
+    <header class="sec-head">
+      <span class="num">02</span>
+      <h2 data-i18n="l.title"></h2>
+      <p data-i18n="l.sub"></p>
+    </header>
+    <div class="l-grid">
+      <ul class="points" id="l-points"></ul>
+      <figure class="shot"><img src="assets/launcher.webp?v=1" alt="" loading="lazy" width="1280" height="800"></figure>
     </div>
   </section>
 
-  <!-- 4. about + questions -->
   <section class="sec split" id="about">
-    <div class="about reveal">
-      <p class="kicker"><span class="dot"></span><span data-i18n="about.kicker"></span></p>
-      <h2 data-i18n="about.title"></h2>
+    <div>
+      <header class="sec-head"><span class="num">03</span><h2 data-i18n="about.title"></h2></header>
       <div class="prose" id="about-text"></div>
     </div>
-    <div class="qa reveal">
-      <p class="kicker"><span class="dot"></span><span data-i18n="faq.kicker"></span></p>
+    <div>
+      <header class="sec-head"><span class="num">04</span><h2 data-i18n="faq.title"></h2></header>
       <div class="faq" id="faq"></div>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="sig" dir="ltr"><b>Blazma</b><span>TOOLS FAMILY</span></div>
+  <span class="mark"><img src="logos/nakhla.svg?v=2" alt=""><b data-i18n="brand"></b></span>
   <p><span data-i18n="foot"></span> · <a href="https://github.com/mr-kateba" target="_blank" rel="noopener"><bdi>GitHub</bdi></a></p>
 </footer>
 
-<script src="assets/app.js?v=202611252110"></script>
+<script src="assets/app.js?v=202612012000"></script>
 </body>
 </html>
