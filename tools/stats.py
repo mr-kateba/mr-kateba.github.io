@@ -8,7 +8,7 @@ import json, os, re, urllib.request
 from pathlib import Path
 
 TOOLS = {"boost": "Blazma-Boost", "ai": "blazma-ai", "get": "Blazma-Get", "cyber": "Blazma-Cyber", "tweak": "Blazma-Tweak"}
-PREFER = [r"(?i)^(Nakhla|Blazma)Boost\.zip$", r"(?i)^(Nakhla|Blazma)Tweak\.ps1$", r"(?i)setup.*\.exe$", r"(?i)\.exe$", r"(?i)portable.*\.zip$", r"(?i)win.*\.zip$", r"(?i)\.zip$"]
+PREFER = [r"(?i)^NakhlaBoost\.zip$", r"(?i)^NakhlaTweak\.ps1$", r"(?i)^BlazmaBoost\.zip$", r"(?i)^BlazmaTweak\.ps1$", r"(?i)setup.*\.exe$", r"(?i)\.exe$", r"(?i)portable.*\.zip$", r"(?i)win.*\.zip$", r"(?i)\.zip$"]
 
 def api(path):
     req = urllib.request.Request("https://api.github.com/" + path, headers={"Accept": "application/vnd.github+json", "User-Agent": "kateba-site"})
