@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر، بدون حسابات وبدون تتبع.">
 <meta name="twitter:image" content="https://mr-kateba.github.io/assets/og-nakhla.png">
 <link rel="preload" href="assets/fonts/readex-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=202612012000">
+<link rel="stylesheet" href="assets/site.css?v=202612022330">
 </head>
 <body>
 
@@ -36,10 +36,11 @@
     <span class="wm"><b data-i18n="brand"></b><small>NAKHLA</small></span>
   </a>
   <nav class="links">
+    <a href="#start" data-i18n="nav.start"></a>
     <a href="#tools" data-i18n="nav.tools"></a>
-    <a href="#launcher" data-i18n="nav.launcher"></a>
     <a href="#about" data-i18n="nav.about"></a>
   </nav>
+  <a class="btn sm bar-get" id="bar-get" target="_blank" rel="noopener"></a>
   <button class="lang" id="lang" type="button"></button>
 </header>
 
@@ -50,42 +51,64 @@
       <h1 data-i18n="hero.title"></h1>
       <p class="lead" data-i18n="hero.lead"></p>
       <div class="cta">
-        <a class="btn primary" id="get-launcher" href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest" target="_blank" rel="noopener"></a>
-        <a class="btn" href="#tools" data-i18n="hero.browse"></a>
+        <a class="btn primary big" id="get-launcher" target="_blank" rel="noopener"></a>
+        <a class="btn big" href="#tools" data-i18n="hero.browse"></a>
       </div>
+      <p class="cta-note" id="cta-note"></p>
     </div>
-    <dl class="facts" id="facts"></dl>
+
+    <div class="demo" id="demo" aria-hidden="true">
+      <div class="win">
+        <div class="win-bar">
+          <span class="win-title"><img src="logos/nakhla.svg?v=3" alt=""><b>Nakhla</b></span>
+          <span class="win-ctl"><i></i><i></i><i></i></span>
+        </div>
+        <div class="win-body">
+          <div class="win-head"><b id="demo-title"></b><span id="demo-sub"></span></div>
+          <ul class="win-list" id="demo-list"></ul>
+        </div>
+      </div>
+      <p class="demo-cap" id="demo-cap"></p>
+    </div>
+
+    <ul class="facts" id="facts"></ul>
+  </section>
+
+  <section class="sec" id="start">
+    <header class="sec-head">
+      <h2 data-i18n="start.title"></h2>
+      <p data-i18n="start.sub"></p>
+    </header>
+    <ol class="steps" id="steps"></ol>
   </section>
 
   <section class="sec" id="tools">
     <header class="sec-head">
-      <span class="num">01</span>
       <h2 data-i18n="tools.title"></h2>
       <p data-i18n="tools.sub"></p>
     </header>
-    <div class="featured" id="featured"></div>
-    <ol class="index" id="index"></ol>
+    <div class="needs" id="needs" role="tablist"></div>
+    <div class="picker">
+      <ul class="tlist" id="tlist"></ul>
+      <article class="detail" id="detail" aria-live="polite"></article>
+    </div>
   </section>
 
-  <section class="sec launcher" id="launcher">
+  <section class="sec" id="why">
     <header class="sec-head">
-      <span class="num">02</span>
       <h2 data-i18n="l.title"></h2>
       <p data-i18n="l.sub"></p>
     </header>
-    <div class="l-grid">
-      <ul class="points" id="l-points"></ul>
-      <figure class="shot"><img src="assets/launcher.webp?v=1" alt="" loading="lazy" width="1280" height="800"></figure>
-    </div>
+    <ul class="points" id="l-points"></ul>
   </section>
 
   <section class="sec split" id="about">
     <div>
-      <header class="sec-head"><span class="num">03</span><h2 data-i18n="about.title"></h2></header>
+      <header class="sec-head"><h2 data-i18n="about.title"></h2></header>
       <div class="prose" id="about-text"></div>
     </div>
     <div>
-      <header class="sec-head"><span class="num">04</span><h2 data-i18n="faq.title"></h2></header>
+      <header class="sec-head"><h2 data-i18n="faq.title"></h2></header>
       <div class="faq" id="faq"></div>
     </div>
   </section>
@@ -96,6 +119,6 @@
   <p><span data-i18n="foot"></span> · <a href="https://github.com/mr-kateba" target="_blank" rel="noopener"><bdi>GitHub</bdi></a></p>
 </footer>
 
-<script src="assets/app.js?v=202612012000"></script>
+<script src="assets/app.js?v=202612022330"></script>
 </body>
 </html>
