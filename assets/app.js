@@ -18,8 +18,6 @@
       ar: "مدير تحميل عربي مجاني، بديل لـ IDM، ويحمّل الفيديو بالجودة اللي تختارها.", en: "A free download manager, an IDM alternative that also saves videos." },
     { id: "cyber", name: "Nakhla Cyber", repo: "Blazma-Cyber",
       ar: "حماية دفاعية لجهازك: فحص الملفات والتنزيلات، وبرامج بدء التشغيل، والشبكة.", en: "Defensive security for your PC: files, downloads, startup items and network." },
-    { id: "nt", name: "Nakhla NT", repo: "blazma-nt",
-      ar: "مراقبة الشبكة: مين متصل بالراوتر، ومع مين يتكلم.", en: "Network monitor: who is on your router and who they talk to." },
     { id: "crosshair", name: "Nakhla Crosshair", repo: "blazma-Crosshair",
       ar: "علامة تصويب فوق أي لعبة، آمنة مع أنظمة مكافحة الغش.", en: "A crosshair overlay for any game, anti-cheat safe." }
   ];
@@ -30,7 +28,7 @@
       "nav.tools": "الأدوات", "nav.launcher": "اللانشر", "nav.about": "عني",
       "hero.eyebrow": "عائلة أدوات ويندوز من kateba",
       "hero.title": "أدوات ويندوز <em>بالعربي</em>، مجانية ومفتوحة المصدر.",
-      "hero.lead": "سبع أدوات لتحسين جهازك وحمايته والتحميل والذكاء الاصطناعي. بدون حسابات ولا إعلانات ولا تتبع.",
+      "hero.lead": "ست أدوات لتحسين جهازك وحمايته والتحميل والذكاء الاصطناعي. بدون حسابات ولا إعلانات ولا تتبع.",
       "hero.get": "حمّل نخلة", "hero.getSub": "لانشر واحد تثبّت منه كل الأدوات وتحدّثها.", "hero.browse": "تصفّح الأدوات",
       "f.tools": "أدوات", "f.downloads": "تحميل", "f.open": "مفتوحة المصدر", "f.price": "السعر",
       "tools.title": "الأدوات", "tools.sub": "كل أداة تنزل من صفحة إصداراتها الرسمية على GitHub.",
@@ -65,7 +63,7 @@
       "nav.tools": "Tools", "nav.launcher": "Launcher", "nav.about": "About",
       "hero.eyebrow": "A family of Windows tools by kateba",
       "hero.title": "Windows tools in <em>Arabic</em>, free and open source.",
-      "hero.lead": "Seven tools to tune and protect your PC, download, and run AI locally. No accounts, ads or tracking.",
+      "hero.lead": "Six tools to tune and protect your PC, download, and run AI locally. No accounts, ads or tracking.",
       "hero.get": "Get Nakhla", "hero.getSub": "One launcher to install and update every tool.", "hero.browse": "Browse the tools",
       "f.tools": "tools", "f.downloads": "downloads", "f.open": "open source", "f.price": "price",
       "tools.title": "The tools", "tools.sub": "Every tool downloads from its official GitHub releases page.",
