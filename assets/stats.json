@@ -1,85 +1,76 @@
 {
- "tools": {
-  "ai": {
-   "date": "2026-11-28",
-   "downloads": 69,
-   "file": "Blazma-AI-Setup-1.0.1.exe",
-   "hasRelease": true,
-   "repo": "blazma-ai",
-   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.0.1/Blazma-AI-Setup-1.0.1.exe",
-   "version": "v1.0.1"
-  },
-  "animation": {
-   "date": "2026-11-19",
-   "downloads": 76,
-   "file": "BlazmaAnimation-1.0.1-setup.exe",
-   "hasRelease": true,
-   "repo": "blazma-Animation",
-   "url": "https://github.com/mr-kateba/blazma-Animation/releases/download/v1.0.1/BlazmaAnimation-1.0.1-setup.exe",
-   "version": "v1.0.1"
-  },
-  "boost": {
-   "date": "2026-11-20",
-   "downloads": 84,
-   "file": "BlazmaBoost.zip",
-   "hasRelease": true,
-   "repo": "Blazma-Boost",
-   "url": "https://github.com/mr-kateba/Blazma-Boost/releases/download/26.11.20/BlazmaBoost.zip",
-   "version": "26.11.20"
-  },
-  "crosshair": {
-   "date": "2026-08-04",
-   "downloads": 18,
-   "file": "Blazma-v1.0.0-win64.zip",
-   "hasRelease": true,
-   "repo": "blazma-Crosshair",
-   "url": "https://github.com/mr-kateba/blazma-Crosshair/releases/download/v1.0.0/Blazma-v1.0.0-win64.zip",
-   "version": "v1.0.0"
-  },
-  "cyber": {
-   "date": "2026-10-08",
-   "downloads": 14,
-   "file": "Blazma-Cyber-1.1.8-x64-setup.exe",
-   "hasRelease": true,
-   "repo": "Blazma-Cyber",
-   "url": "https://github.com/mr-kateba/Blazma-Cyber/releases/download/v1.1.8/Blazma-Cyber-1.1.8-x64-setup.exe",
-   "version": "v1.1.8"
-  },
-  "get": {
-   "date": "2026-11-20",
-   "downloads": 90,
-   "file": "BlazmaGet-Setup-1.3.1.exe",
-   "hasRelease": true,
-   "repo": "Blazma-Get",
-   "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.3.1/BlazmaGet-Setup-1.3.1.exe",
-   "version": "v1.3.1"
-  },
-  "nt": {
-   "date": "2026-10-02",
-   "downloads": 1,
-   "file": "blazma.nt-Setup-1.0.1.exe",
-   "hasRelease": true,
-   "repo": "blazma-nt",
-   "url": "https://github.com/mr-kateba/blazma-nt/releases/download/v1.0.1/blazma.nt-Setup-1.0.1.exe",
-   "version": "v1.0.1"
-  },
-  "sandbox": {
-   "date": "2026-10-14",
-   "downloads": 6,
-   "file": "BlazmaSandbox-0.1.3-setup.exe",
-   "hasRelease": true,
-   "repo": "Blazma-Sandbox",
-   "url": "https://github.com/mr-kateba/Blazma-Sandbox/releases/download/v0.1.3/BlazmaSandbox-0.1.3-setup.exe",
-   "version": "v0.1.3"
-  },
-  "tweak": {
-   "date": "2026-11-25",
-   "downloads": 12,
-   "file": "BlazmaTweak.ps1",
-   "hasRelease": true,
-   "repo": "Blazma-Tweak",
-   "url": "https://github.com/mr-kateba/Blazma-Tweak/releases/download/v0.2.0/BlazmaTweak.ps1",
-   "version": "v0.2.0"
+  "tools": {
+    "ai": {
+      "date": "2026-11-28",
+      "downloads": 69,
+      "file": "Blazma-AI-Setup-1.0.1.exe",
+      "hasRelease": true,
+      "repo": "blazma-ai",
+      "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.0.1/Blazma-AI-Setup-1.0.1.exe",
+      "version": "v1.0.1"
+    },
+    "boost": {
+      "date": "2026-11-20",
+      "downloads": 84,
+      "file": "BlazmaBoost.zip",
+      "hasRelease": true,
+      "repo": "Blazma-Boost",
+      "url": "https://github.com/mr-kateba/Blazma-Boost/releases/download/26.11.20/BlazmaBoost.zip",
+      "version": "26.11.20"
+    },
+    "crosshair": {
+      "date": "2026-08-04",
+      "downloads": 18,
+      "file": "Blazma-v1.0.0-win64.zip",
+      "hasRelease": true,
+      "repo": "blazma-Crosshair",
+      "url": "https://github.com/mr-kateba/blazma-Crosshair/releases/download/v1.0.0/Blazma-v1.0.0-win64.zip",
+      "version": "v1.0.0"
+    },
+    "cyber": {
+      "date": "2026-10-08",
+      "downloads": 14,
+      "file": "Blazma-Cyber-1.1.8-x64-setup.exe",
+      "hasRelease": true,
+      "repo": "Blazma-Cyber",
+      "url": "https://github.com/mr-kateba/Blazma-Cyber/releases/download/v1.1.8/Blazma-Cyber-1.1.8-x64-setup.exe",
+      "version": "v1.1.8"
+    },
+    "get": {
+      "date": "2026-11-20",
+      "downloads": 90,
+      "file": "BlazmaGet-Setup-1.3.1.exe",
+      "hasRelease": true,
+      "repo": "Blazma-Get",
+      "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.3.1/BlazmaGet-Setup-1.3.1.exe",
+      "version": "v1.3.1"
+    },
+    "nt": {
+      "date": "2026-10-02",
+      "downloads": 1,
+      "file": "blazma.nt-Setup-1.0.1.exe",
+      "hasRelease": true,
+      "repo": "blazma-nt",
+      "url": "https://github.com/mr-kateba/blazma-nt/releases/download/v1.0.1/blazma.nt-Setup-1.0.1.exe",
+      "version": "v1.0.1"
+    },
+    "sandbox": {
+      "date": "2026-10-14",
+      "downloads": 6,
+      "file": "BlazmaSandbox-0.1.3-setup.exe",
+      "hasRelease": true,
+      "repo": "Blazma-Sandbox",
+      "url": "https://github.com/mr-kateba/Blazma-Sandbox/releases/download/v0.1.3/BlazmaSandbox-0.1.3-setup.exe",
+      "version": "v0.1.3"
+    },
+    "tweak": {
+      "date": "2026-11-25",
+      "downloads": 12,
+      "file": "BlazmaTweak.ps1",
+      "hasRelease": true,
+      "repo": "Blazma-Tweak",
+      "url": "https://github.com/mr-kateba/Blazma-Tweak/releases/download/v0.2.0/BlazmaTweak.ps1",
+      "version": "v0.2.0"
+    }
   }
- }
 }
