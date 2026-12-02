@@ -1,49 +1,49 @@
 {
-  "tools": {
-    "ai": {
-      "date": "2026-11-28",
-      "downloads": 69,
-      "file": "Blazma-AI-Setup-1.0.1.exe",
-      "hasRelease": true,
-      "repo": "blazma-ai",
-      "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.0.1/Blazma-AI-Setup-1.0.1.exe",
-      "version": "v1.0.1"
-    },
-    "boost": {
-      "date": "2026-11-20",
-      "downloads": 84,
-      "file": "BlazmaBoost.zip",
-      "hasRelease": true,
-      "repo": "Blazma-Boost",
-      "url": "https://github.com/mr-kateba/Blazma-Boost/releases/download/26.11.20/BlazmaBoost.zip",
-      "version": "26.11.20"
-    },
-    "cyber": {
-      "date": "2026-10-08",
-      "downloads": 14,
-      "file": "Blazma-Cyber-1.1.8-x64-setup.exe",
-      "hasRelease": true,
-      "repo": "Blazma-Cyber",
-      "url": "https://github.com/mr-kateba/Blazma-Cyber/releases/download/v1.1.8/Blazma-Cyber-1.1.8-x64-setup.exe",
-      "version": "v1.1.8"
-    },
-    "get": {
-      "date": "2026-11-20",
-      "downloads": 90,
-      "file": "BlazmaGet-Setup-1.3.1.exe",
-      "hasRelease": true,
-      "repo": "Blazma-Get",
-      "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.3.1/BlazmaGet-Setup-1.3.1.exe",
-      "version": "v1.3.1"
-    },
-    "tweak": {
-      "date": "2026-11-25",
-      "downloads": 12,
-      "file": "BlazmaTweak.ps1",
-      "hasRelease": true,
-      "repo": "Blazma-Tweak",
-      "url": "https://github.com/mr-kateba/Blazma-Tweak/releases/download/v0.2.0/BlazmaTweak.ps1",
-      "version": "v0.2.0"
-    }
+ "tools": {
+  "ai": {
+   "date": "2026-12-02",
+   "downloads": 69,
+   "file": "Nakhla-AI-Setup-1.1.0.exe",
+   "hasRelease": true,
+   "repo": "blazma-ai",
+   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.1.0/Nakhla-AI-Setup-1.1.0.exe",
+   "version": "v1.1.0"
+  },
+  "boost": {
+   "date": "2026-12-02",
+   "downloads": 85,
+   "file": "NakhlaBoost.zip",
+   "hasRelease": true,
+   "repo": "Blazma-Boost",
+   "url": "https://github.com/mr-kateba/Blazma-Boost/releases/download/26.12.02/NakhlaBoost.zip",
+   "version": "26.12.02"
+  },
+  "cyber": {
+   "date": "2026-12-02",
+   "downloads": 52,
+   "file": "Nakhla-Cyber-2.0.0-x64-setup.exe",
+   "hasRelease": true,
+   "repo": "Blazma-Cyber",
+   "url": "https://github.com/mr-kateba/Blazma-Cyber/releases/download/v2.0.0/Nakhla-Cyber-2.0.0-x64-setup.exe",
+   "version": "v2.0.0"
+  },
+  "get": {
+   "date": "2026-12-02",
+   "downloads": 96,
+   "file": "NakhlaGet-Setup-1.4.0.exe",
+   "hasRelease": true,
+   "repo": "Blazma-Get",
+   "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.4.0/NakhlaGet-Setup-1.4.0.exe",
+   "version": "v1.4.0"
+  },
+  "tweak": {
+   "date": "2026-12-02",
+   "downloads": 13,
+   "file": "BlazmaTweak.ps1",
+   "hasRelease": true,
+   "repo": "Blazma-Tweak",
+   "url": "https://github.com/mr-kateba/Blazma-Tweak/releases/download/v0.3.0/BlazmaTweak.ps1",
+   "version": "v0.3.0"
   }
+ }
 }
