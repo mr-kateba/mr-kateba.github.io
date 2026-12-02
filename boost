@@ -1,0 +1,10 @@
+# Nakhla Boost launcher
+#   irm mr-kateba.github.io/boost | iex
+#   & ([ScriptBlock]::Create((irm mr-kateba.github.io/boost))) -Preset Gaming
+#
+# Runs the latest Nakhla Boost release, so this file never needs updating.
+# The old link mr-kateba.github.io/win does the same.
+# Source: https://github.com/mr-kateba/Blazma-Boost
+
+$releaseUrl = 'https://github.com/mr-kateba/Blazma-Boost/releases/latest/download/winutil.ps1'
+& ([ScriptBlock]::Create((Invoke-RestMethod -Uri $releaseUrl))) @args

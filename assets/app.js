@@ -10,7 +10,7 @@
   // needs: which "what do you want to do" chips select this tool.
   var TOOLS = [
     { id: "boost", name: "Nakhla Boost", repo: "Blazma-Boost", needs: ["speed", "games"], kind: "script",
-      copy: "irm mr-kateba.github.io/win | iex",
+      copy: "irm mr-kateba.github.io/boost | iex",
       ar: { s: "تحسين ويندوز والألعاب، وأكثر من 200 برنامج بضغطة.", l: "كل اللي يحتاجه جهاز جديد أو بطيء في مكان واحد: تحسينات جاهزة، وتثبيت برامجك دفعة وحدة.",
         f: ["تحسينات ويندوز والألعاب جاهزة، تختار اللي تبيه.", "تثبيت أكثر من 200 برنامج دفعة وحدة، وتحديثها كلها.", "إصلاحات ويندوز وتحديثاته بضغطة."] },
       en: { s: "Windows and gaming tweaks, and 200+ apps in one click.", l: "Everything a new or slow PC needs in one place: ready-made tweaks and all your apps installed at once.",
@@ -85,7 +85,7 @@
         ["هل الأدوات آمنة؟", "الكود كله مفتوح على GitHub وتقدر تراجعه. حمّل دائماً من هذا الموقع أو من صفحة الإصدارات في GitHub، ولا تحمّل نسخ من مواقع ثانية."],
         ["كانت الأدوات اسمها بلازما؟", "نعم. بلازما صار اسمها نخلة. الأدوات نفسها، والنسخ المثبّتة تتحدّث عادي وإعداداتك تبقى."],
         ["ليش ويندوز يطلع تحذير SmartScreen؟", "لأن البرامج الجديدة غير الموقّعة بشهادة مدفوعة يطلع لها هذا التحذير. اضغط «معلومات إضافية» ثم «تشغيل على أي حال»."],
-        ["كيف أشغّل Nakhla Boost؟", "افتح PowerShell كمسؤول، والصق الأمر <code>irm mr-kateba.github.io/win | iex</code>، أو شغّله من نخلة."],
+        ["كيف أشغّل Nakhla Boost؟", "افتح PowerShell كمسؤول، والصق الأمر <code>irm mr-kateba.github.io/boost | iex</code>، أو شغّله من نخلة."],
         ["هل تجمع الأدوات بياناتي؟", "لا. الأدوات تشتغل على جهازك، وما ترسل بيانات لأي سيرفر."],
         ["لقيت مشكلة أو عندي اقتراح، وين أكتبه؟", "افتح صفحة الأداة في GitHub واكتبه في قسم Issues."]
       ]
@@ -134,7 +134,7 @@
         ["Are the tools safe?", "All the code is open on GitHub for anyone to review. Always download from this site or the GitHub releases page, never from other sites."],
         ["Weren't these called Blazma?", "Yes. Blazma is now Nakhla. Same tools; installed copies keep updating and keep your settings."],
         ["Why does Windows show a SmartScreen warning?", "New programs that aren't signed with a paid certificate get this warning. Click \"More info\" then \"Run anyway\"."],
-        ["How do I run Nakhla Boost?", "Open PowerShell as administrator and paste <code>irm mr-kateba.github.io/win | iex</code>, or start it from Nakhla."],
+        ["How do I run Nakhla Boost?", "Open PowerShell as administrator and paste <code>irm mr-kateba.github.io/boost | iex</code>, or start it from Nakhla."],
         ["Do the tools collect my data?", "No. They run on your PC and don't send data to any server."],
         ["Found a bug or have an idea?", "Open the tool's GitHub page and post it under Issues."]
       ]
