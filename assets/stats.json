@@ -45,15 +45,6 @@
       "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.3.1/BlazmaGet-Setup-1.3.1.exe",
       "version": "v1.3.1"
     },
-    "nt": {
-      "date": "2026-10-02",
-      "downloads": 1,
-      "file": "blazma.nt-Setup-1.0.1.exe",
-      "hasRelease": true,
-      "repo": "blazma-nt",
-      "url": "https://github.com/mr-kateba/blazma-nt/releases/download/v1.0.1/blazma.nt-Setup-1.0.1.exe",
-      "version": "v1.0.1"
-    },
     "tweak": {
       "date": "2026-11-25",
       "downloads": 12,
