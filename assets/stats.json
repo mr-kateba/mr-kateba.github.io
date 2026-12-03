@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-02",
-   "downloads": 70,
+   "downloads": 75,
    "file": "Nakhla-AI-Setup-1.1.0.exe",
    "hasRelease": true,
    "repo": "blazma-ai",
@@ -11,7 +11,7 @@
   },
   "boost": {
    "date": "2026-12-02",
-   "downloads": 89,
+   "downloads": 96,
    "file": "NakhlaBoost.zip",
    "hasRelease": true,
    "repo": "Blazma-Boost",
@@ -20,7 +20,7 @@
   },
   "cyber": {
    "date": "2026-12-02",
-   "downloads": 56,
+   "downloads": 58,
    "file": "Nakhla-Cyber-2.0.1-x64-setup.exe",
    "hasRelease": true,
    "repo": "Blazma-Cyber",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 97,
+   "downloads": 102,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "Blazma-Get",
@@ -38,7 +38,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 22,
+   "downloads": 27,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "Blazma-Tweak",
