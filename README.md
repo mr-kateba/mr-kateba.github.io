@@ -2,7 +2,7 @@
 
 The Nakhla tools site: https://mr-kateba.github.io
 
-One page in Arabic and English: the five Nakhla tools (with versions and downloads), the Nakhla launcher, about, FAQ.
+One page in Arabic and English: the six Nakhla tools (with versions and downloads), the Nakhla launcher, about, FAQ.
 
 - Content: `assets/app.js` (`TOOLS`, `TEXT`). Styles: `assets/site.css` (ink-and-yellow tokens at the top).
 - `assets/stats.json` is rebuilt every day by `.github/workflows/stats.yml` (`tools/stats.py`).
