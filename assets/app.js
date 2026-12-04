@@ -35,10 +35,15 @@
       ar: { s: "ذكاء اصطناعي يشتغل على جهازك، بدون اشتراك.", l: "محادثة مع نماذج مفتوحة تشتغل على جهازك، فكلامك وملفاتك ما تطلع منه.",
         f: ["يشتغل بدون إنترنت وبدون اشتراك.", "تسأله عن ملفاتك، وتكلّمه بالصوت.", "يساعدك في البرمجة داخل VS Code."] },
       en: { s: "AI that runs on your own PC, no subscription.", l: "Chat with open models running on your PC, so your words and files never leave it.",
-        f: ["Works offline, with no subscription.", "Ask about your files, and talk to it by voice.", "Helps you code inside VS Code."] } }
+        f: ["Works offline, with no subscription.", "Ask about your files, and talk to it by voice.", "Helps you code inside VS Code."] } },
+    { id: "motion", name: "Nakhla Motion", repo: "nakhla-motion-releases", needs: ["anim"],
+      ar: { s: "حركة من فيديو على شخصية ثلاثية الأبعاد.", l: "نخلة موشن يستخرج حركة الإنسان من فيديو عادي، ويطبّقها على شخصية ثلاثية الأبعاد، وتعدّلها وتصدّرها لبرامج الأنيميشن ومحركات الألعاب. يحتاج كرت NVIDIA.",
+        f: ["التقاط الحركة من فيديو عادي، بدون بدلة ولا حساسات.", "تعديل الحركة على شخصيتك، وتصدير GLB وBVH وFBX لـ Unity وUnreal وBlender.", "المحرك يتجهّز عند أول تشغيل (حوالي 35 جيجابايت)."] },
+      en: { s: "Motion from a video onto a 3D character.", l: "Nakhla Motion captures human motion from an ordinary video, puts it on a 3D character, and lets you edit and export it for animation tools and game engines. Needs an NVIDIA GPU.",
+        f: ["Motion capture from a normal video, no suit or sensors.", "Edit the motion on your character; export GLB, BVH and FBX for Unity, Unreal and Blender.", "The engine is set up on first run (about 35 GB)."] } }
   ];
 
-  var NEEDS = ["all", "speed", "games", "protect", "download", "ai"];
+  var NEEDS = ["all", "speed", "games", "protect", "download", "ai", "anim"];
 
   var TEXT = {
     ar: {
@@ -46,13 +51,13 @@
       "nav.start": "ابدأ", "nav.tools": "الأدوات", "nav.about": "عني",
       "hero.eyebrow": "عائلة أدوات ويندوز من kateba",
       "hero.title": "أدوات ويندوز <em>بالعربي</em>، مجانية ومفتوحة المصدر.",
-      "hero.lead": "خمس أدوات تسرّع جهازك وتحميه، وتحمّل أسرع، وتشغّل الذكاء الاصطناعي عندك. بدون حسابات ولا إعلانات ولا تتبع.",
+      "hero.lead": "ست أدوات تسرّع جهازك وتحميه، وتحمّل أسرع، وتشغّل الذكاء الاصطناعي عندك، وتحرّك شخصيات ثلاثية الأبعاد. بدون حسابات ولا إعلانات ولا تتبع.",
       "hero.get": "حمّل نخلة", "hero.browse": "وش الأدوات؟", "bar.get": "حمّل",
       note: "لويندوز 10 و11 · مجاني", noteV: "الإصدار",
-      "demo.title": "المكتبة", "demo.sub": "5 أدوات",
+      "demo.title": "المكتبة", "demo.sub": "6 أدوات",
       demoCap: { idle: "هذا نخلة: تختار الأداة وتضغط تثبيت.", busy: "ينزّل {t} ويتأكد من بصمته قبل التثبيت…", done: "جاهز. ويتحدّث لحاله بعدين." },
       btn: { install: "تثبيت", run: "تشغيل", done: "مثبّت" },
-      f: [["5", "أدوات"], ["+{d}", "تحميل"], ["100%", "مفتوحة المصدر"], ["0", "تكلفة، كلها مجانية"]],
+      f: [["6", "أدوات"], ["+{d}", "تحميل"], ["100%", "مفتوحة المصدر"], ["0", "تكلفة، كلها مجانية"]],
       "start.title": "تبدأ في دقيقة", "start.sub": "ثلاث خطوات، وما تحتاج حساب.",
       steps: [
         ["حمّل نخلة", "برنامج صغير تثبّت منه كل الأدوات."],
@@ -61,7 +66,7 @@
       ],
       alt: "<b>تبي تسرّع جهازك الحين بدون تثبيت؟</b> افتح PowerShell كمسؤول والصق هذا الأمر:",
       "tools.title": "وش تبي تسوي؟", "tools.sub": "اختر اللي تحتاجه ونقول لك أي أداة تناسبك.",
-      need: { all: "كل الأدوات", speed: "أسرّع جهازي", games: "أحسّن الألعاب", protect: "أحمي جهازي", download: "أحمّل ملفات وفيديو", ai: "ذكاء اصطناعي" },
+      need: { all: "كل الأدوات", speed: "أسرّع جهازي", games: "أحسّن الألعاب", protect: "أحمي جهازي", download: "أحمّل ملفات وفيديو", ai: "ذكاء اصطناعي", anim: "أحرّك شخصيات 3D" },
       viaLauncher: "ثبّتها من نخلة", direct: "تحميل مباشر", page: "صفحة GitHub", copy: "نسخ",
       scriptHint: "ما تحتاج تثبيت: تشتغل من الأمر، أو من نخلة بضغطة.",
       appHint: "أو ثبّتها من نخلة وتتحدّث لحالها.",
@@ -95,13 +100,13 @@
       "nav.start": "Start", "nav.tools": "Tools", "nav.about": "About",
       "hero.eyebrow": "A family of Windows tools by kateba",
       "hero.title": "Windows tools in <em>Arabic</em>, free and open source.",
-      "hero.lead": "Five tools to speed up and protect your PC, download faster, and run AI on your own machine. No accounts, ads or tracking.",
+      "hero.lead": "Six tools to speed up and protect your PC, download faster, run AI on your own machine, and animate 3D characters. No accounts, ads or tracking.",
       "hero.get": "Get Nakhla", "hero.browse": "See the tools", "bar.get": "Download",
       note: "Windows 10 and 11 · free", noteV: "version",
-      "demo.title": "Library", "demo.sub": "5 tools",
+      "demo.title": "Library", "demo.sub": "6 tools",
       demoCap: { idle: "This is Nakhla: pick a tool and press Install.", busy: "Downloading {t} and checking its fingerprint…", done: "Ready. It keeps itself up to date." },
       btn: { install: "Install", run: "Run", done: "Installed" },
-      f: [["5", "tools"], ["{d}+", "downloads"], ["100%", "open source"], ["0", "cost, all free"]],
+      f: [["6", "tools"], ["{d}+", "downloads"], ["100%", "open source"], ["0", "cost, all free"]],
       "start.title": "Start in a minute", "start.sub": "Three steps, no account.",
       steps: [
         ["Get Nakhla", "A small app you install every tool from."],
@@ -110,7 +115,7 @@
       ],
       alt: "<b>Want a faster PC right now, without installing anything?</b> Open PowerShell as admin and paste:",
       "tools.title": "What do you want to do?", "tools.sub": "Pick what you need and we'll show the tool for it.",
-      need: { all: "All tools", speed: "Speed up my PC", games: "Better gaming", protect: "Protect my PC", download: "Download files and video", ai: "AI" },
+      need: { all: "All tools", speed: "Speed up my PC", games: "Better gaming", protect: "Protect my PC", download: "Download files and video", ai: "AI", anim: "Animate 3D characters" },
       viaLauncher: "Install with Nakhla", direct: "Direct download", page: "GitHub page", copy: "Copy",
       scriptHint: "Nothing to install: run it from the command, or from Nakhla in one click.",
       appHint: "Or install it from Nakhla and it updates itself.",
@@ -189,7 +194,7 @@
   function launcherUrl() { return (launcher && launcher.url) || RELEASES; }
 
   /* ---------- the launcher demo in the hero ---------- */
-  var demo = { state: { ai: "done", boost: "run", tweak: "run", get: "install", cyber: "install" }, busy: null, pct: 0, cap: "idle", timer: 0 };
+  var demo = { state: { ai: "done", boost: "run", tweak: "run", get: "install", cyber: "install", motion: "install" }, busy: null, pct: 0, cap: "idle", timer: 0 };
   function btnHtml(id) {
     var s = demo.state[id], b = T("btn");
     if (s === "busy") return '<span class="fill" style="width:' + demo.pct + '%"></span><span class="pct">' + demo.pct + "%</span>";
@@ -201,7 +206,7 @@
     $("demo-title").textContent = T("demo.title"); $("demo-sub").textContent = T("demo.sub");
     var ul = $("demo-list");
     if (!ul.children.length) {
-      ["ai", "boost", "tweak", "get", "cyber"].forEach(function (id) {
+      ["ai", "boost", "tweak", "get", "cyber", "motion"].forEach(function (id) {
         var li = el("li"); li.dataset.id = id;
         li.innerHTML = '<img src="logos/' + id + '.svg?v=2" alt=""><div><div class="wn"></div><div class="wd"></div></div><div class="wb"></div>';
         li.onclick = function () { pick(id, true); };

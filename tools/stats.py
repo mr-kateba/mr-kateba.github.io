@@ -7,7 +7,7 @@ download link (installer first, then a portable zip, then the release page).
 import json, os, re, urllib.request
 from pathlib import Path
 
-TOOLS = {"boost": "Blazma-Boost", "ai": "blazma-ai", "get": "Blazma-Get", "cyber": "Blazma-Cyber", "tweak": "Blazma-Tweak"}
+TOOLS = {"boost": "Blazma-Boost", "ai": "blazma-ai", "get": "Blazma-Get", "cyber": "Blazma-Cyber", "tweak": "Blazma-Tweak", "motion": "nakhla-motion-releases"}
 PREFER = [r"(?i)^NakhlaBoost\.zip$", r"(?i)^NakhlaTweak\.ps1$", r"(?i)^BlazmaBoost\.zip$", r"(?i)^BlazmaTweak\.ps1$", r"(?i)setup.*\.exe$", r"(?i)\.exe$", r"(?i)portable.*\.zip$", r"(?i)win.*\.zip$", r"(?i)\.zip$"]
 
 def api(path):
