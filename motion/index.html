@@ -20,6 +20,10 @@ a{color:#F5C518}
 .shots img{width:100%;height:auto;border:1px solid #2B2B2F;display:block}
 .en{direction:ltr;text-align:left;border-top:1px solid #2B2B2F;margin-top:40px;padding-top:8px}
 .ltr{direction:ltr;unicode-bidi:isolate}
+.demo video,.demo img{width:100%;height:auto;border:1px solid #2B2B2F;display:block;background:#0B0B0C}
+.demo{margin-top:24px}
+.cap{font-size:14px;color:#A6A6A0;margin:6px 0 0}
+ol.steps li{margin:4px 0}
 </style>
 </head><body><main>
 <header><img src="../logos/motion.svg" alt=""><div><h1>نخلة موشن <span class="ltr">· Nakhla Motion</span></h1><p class="sub">حركة من فيديو على شخصية ثلاثية الأبعاد <span id="ver" class="ltr"></span></p></div></header>
@@ -27,17 +31,36 @@ a{color:#F5C518}
 <a class="btn dl" href="https://github.com/mr-kateba/nakhla-motion-releases/releases/latest">تحميل لويندوز</a>
 <a class="btn g" href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest">أو ثبّته من نخلة</a>
 <p class="note">يحتاج ويندوز 10 أو 11 وكرت شاشة <b>NVIDIA</b>. المحرك يتجهّز عند أول تشغيل ويحتاج حوالي 35 جيجابايت.</p>
+<div class="demo">
+<video src="demo.webm" poster="demo-poster.webp" width="960" height="540" autoplay muted loop playsinline aria-label="فيديو رقص على اليسار والحركة نفسها على شخصية ثلاثية الأبعاد على اليمين"><img src="demo.gif" width="720" height="406" alt="فيديو رقص والحركة نفسها على شخصية ثلاثية الأبعاد"></video>
+<p class="cap">لقطة حقيقية من البرنامج: رقصة مدتها 9 ثوانٍ، والحركة المستخرجة منها على شخصية. <a href="demo.gif">GIF</a> · <a href="https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.2.1/nakhla-motion-demo.mp4">MP4</a></p>
+</div>
 <div class="shots">
 <img src="studio.webp" width="1360" height="860" alt="الاستوديو: حركة ملتقطة من فيديو على شخصية">
 <img src="advanced.webp" width="1360" height="860" alt="الوضع المتقدم: تعديل الحركة والقفز" loading="lazy">
 <img src="home.webp" width="1360" height="860" alt="الصفحة الرئيسية" loading="lazy">
 </div>
+<h2>درس: من فيديو رقص إلى حركة ثلاثية الأبعاد</h2>
+<video src="nakhla-motion-tutorial.mp4" poster="tutorial-poster.webp" width="1280" height="720" controls preload="none" playsinline style="width:100%;height:auto;border:1px solid #2B2B2F;display:block"></video>
+<p class="cap">فيديو الدرس بالعربي (دقيقة واحدة). <a href="nakhla-motion-tutorial.mp4" download>تحميل الفيديو</a></p>
+<ol class="steps">
+<li>افتح نخلة موشن. تظهر الصفحة الرئيسية وفيها «حركة من فيديو».</li>
+<li>اسحب ملف الفيديو وأسقطه في النافذة، أو اضغط «حركة من فيديو» واختره.</li>
+<li>اضغط «ابدأ» لاستخراج الحركة. كل شيء يتم على جهازك، ولا يُرفع الفيديو إلى أي مكان. قد يستغرق بضع دقائق.</li>
+<li>عندما تجهز الحركة افتحها في «الاستوديو»، فترى الفيديو بجانب الشخصية وهي تتحرك معه.</li>
+<li>اختر الشخصية التي تريدها من اللوحة الجانبية.</li>
+<li>فعّل «إصلاح القدمين» حتى لا تنزلق القدمان، وقليلاً من «التنعيم» لإزالة الارتجاف.</li>
+<li>احفظ الحركة في «المكتبة» باسم واضح مثل «رقصة».</li>
+<li>صدّر الحركة مع الشخصية (مثلاً بصيغة GLB) لتفتحها في برامج التصميم ومحركات الألعاب.</li>
+</ol>
+<p class="note">مقطع الرقص: «Hip-Hop Dancer» من cottonbro studio على Pexels (رخصة Pexels).</p>
 <h2>التراخيص</h2>
 <ul><li>RGB MoCap: رخصة MIT.</li><li>نماذج GEM-X وSOMA: حسب شروط NVIDIA.</li><li>شخصيات Quaternius: CC0.</li></ul>
 <section class="en">
 <h2>Nakhla Motion</h2>
 <p>Captures human motion from an ordinary video, puts it on a 3D character, and lets you edit and export it for animation tools and game engines (GLB, BVH and FBX for Unity, Unreal and Blender). Arabic and English interface.</p>
 <a class="btn dl" href="https://github.com/mr-kateba/nakhla-motion-releases/releases/latest">Download for Windows</a>
+<p>Demo: a 9-second dance clip and the extracted motion on a 3D character (above). Step-by-step walkthrough with Arabic captions: <a href="nakhla-motion-tutorial.mp4">tutorial video</a>.</p>
 <p class="note">Needs Windows 10 or 11 and an <b>NVIDIA GPU</b>. The engine is set up on first run and needs about 35 GB. Licences: RGB MoCap MIT, GEM-X / SOMA under NVIDIA terms, Quaternius CC0.</p>
 <p><a href="../">mr-kateba.github.io</a> · <a href="https://github.com/mr-kateba/nakhla-motion-releases">GitHub</a></p>
 </section>
