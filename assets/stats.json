@@ -11,7 +11,7 @@
   },
   "boost": {
    "date": "2026-12-02",
-   "downloads": 100,
+   "downloads": 102,
    "file": "NakhlaBoost.zip",
    "hasRelease": true,
    "repo": "Blazma-Boost",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 109,
+   "downloads": 110,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "Blazma-Get",
@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-04",
-   "downloads": 0,
+   "downloads": 9,
    "file": "Nakhla-Motion-0.2.1-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
