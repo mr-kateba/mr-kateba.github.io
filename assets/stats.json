@@ -37,13 +37,13 @@
    "version": "v1.4.0"
   },
   "motion": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "downloads": 9,
-   "file": "Nakhla-Motion-0.2.1-x64-setup.exe",
+   "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
-   "url": "https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.2.1/Nakhla-Motion-0.2.1-x64-setup.exe",
-   "version": "v0.2.1"
+   "url": "https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.3.0/Nakhla-Motion-0.3.0-x64-setup.exe",
+   "version": "v0.3.0"
   },
   "tweak": {
    "date": "2026-12-02",
