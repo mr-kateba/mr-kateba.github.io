@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-03",
-   "downloads": 88,
+   "downloads": 89,
    "file": "Nakhla-AI-Setup-1.1.1.exe",
    "hasRelease": true,
    "repo": "blazma-ai",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 110,
+   "downloads": 112,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "Blazma-Get",
