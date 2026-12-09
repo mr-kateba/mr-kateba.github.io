@@ -20,7 +20,7 @@
   },
   "cyber": {
    "date": "2026-12-03",
-   "downloads": 68,
+   "downloads": 69,
    "file": "Nakhla-Cyber-2.0.2-x64-setup.exe",
    "hasRelease": true,
    "repo": "Blazma-Cyber",
@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-05",
-   "downloads": 25,
+   "downloads": 26,
    "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
@@ -47,7 +47,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 28,
+   "downloads": 31,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "Blazma-Tweak",
