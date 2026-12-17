@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 116,
+   "downloads": 117,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "Blazma-Get",
@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-05",
-   "downloads": 26,
+   "downloads": 27,
    "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
@@ -47,7 +47,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 31,
+   "downloads": 32,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "Blazma-Tweak",
