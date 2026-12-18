@@ -1,13 +1,13 @@
 {
  "tools": {
   "ai": {
-   "date": "2026-12-03",
-   "downloads": 89,
-   "file": "Nakhla-AI-Setup-1.1.1.exe",
+   "date": "2026-12-18",
+   "downloads": 95,
+   "file": "Nakhla-AI-Setup-1.2.0.exe",
    "hasRelease": true,
    "repo": "blazma-ai",
-   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.1.1/Nakhla-AI-Setup-1.1.1.exe",
-   "version": "v1.1.1"
+   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.2.0/Nakhla-AI-Setup-1.2.0.exe",
+   "version": "v1.2.0"
   },
   "boost": {
    "date": "2026-12-02",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 117,
+   "downloads": 120,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "Blazma-Get",
@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-05",
-   "downloads": 27,
+   "downloads": 28,
    "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
