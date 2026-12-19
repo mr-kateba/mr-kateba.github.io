@@ -5,8 +5,8 @@
    "downloads": 96,
    "file": "Nakhla-AI-Setup-1.2.0.exe",
    "hasRelease": true,
-   "repo": "blazma-ai",
-   "url": "https://github.com/mr-kateba/blazma-ai/releases/download/v1.2.0/Nakhla-AI-Setup-1.2.0.exe",
+   "repo": "nakhla-ai",
+   "url": "https://github.com/mr-kateba/nakhla-ai/releases/download/v1.2.0/Nakhla-AI-Setup-1.2.0.exe",
    "version": "v1.2.0"
   },
   "boost": {
@@ -14,8 +14,8 @@
    "downloads": 102,
    "file": "NakhlaBoost.zip",
    "hasRelease": true,
-   "repo": "Blazma-Boost",
-   "url": "https://github.com/mr-kateba/Blazma-Boost/releases/download/26.12.02.2/NakhlaBoost.zip",
+   "repo": "nakhla-boost",
+   "url": "https://github.com/mr-kateba/nakhla-boost/releases/download/26.12.02.2/NakhlaBoost.zip",
    "version": "26.12.02.2"
   },
   "cyber": {
@@ -23,8 +23,8 @@
    "downloads": 69,
    "file": "Nakhla-Cyber-2.0.2-x64-setup.exe",
    "hasRelease": true,
-   "repo": "Blazma-Cyber",
-   "url": "https://github.com/mr-kateba/Blazma-Cyber/releases/download/v2.0.2/Nakhla-Cyber-2.0.2-x64-setup.exe",
+   "repo": "nakhla-cyber",
+   "url": "https://github.com/mr-kateba/nakhla-cyber/releases/download/v2.0.2/Nakhla-Cyber-2.0.2-x64-setup.exe",
    "version": "v2.0.2"
   },
   "get": {
@@ -32,8 +32,8 @@
    "downloads": 120,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
-   "repo": "Blazma-Get",
-   "url": "https://github.com/mr-kateba/Blazma-Get/releases/download/v1.4.0/NakhlaGet-Setup-1.4.0.exe",
+   "repo": "nakhla-get",
+   "url": "https://github.com/mr-kateba/nakhla-get/releases/download/v1.4.0/NakhlaGet-Setup-1.4.0.exe",
    "version": "v1.4.0"
   },
   "motion": {
@@ -50,8 +50,8 @@
    "downloads": 34,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
-   "repo": "Blazma-Tweak",
-   "url": "https://github.com/mr-kateba/Blazma-Tweak/releases/download/v0.3.2/NakhlaTweak.ps1",
+   "repo": "nakhla-tweak",
+   "url": "https://github.com/mr-kateba/nakhla-tweak/releases/download/v0.3.2/NakhlaTweak.ps1",
    "version": "v0.3.2"
   }
  }

@@ -4,34 +4,34 @@
 (function () {
   "use strict";
 
-  var RELEASES = "https://github.com/mr-kateba/blazma-launcher-releases/releases/latest";
-  var LAUNCHER_API = "https://api.github.com/repos/mr-kateba/blazma-launcher-releases/releases/latest";
+  var RELEASES = "https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest";
+  var LAUNCHER_API = "https://api.github.com/repos/mr-kateba/nakhla-launcher-releases/releases/latest";
 
   // needs: which "what do you want to do" chips select this tool.
   var TOOLS = [
-    { id: "boost", name: "Nakhla Boost", repo: "Blazma-Boost", needs: ["speed", "games"], kind: "script",
+    { id: "boost", name: "Nakhla Boost", repo: "nakhla-boost", needs: ["speed", "games"], kind: "script",
       copy: "irm mr-kateba.github.io/boost | iex",
       ar: { s: "تحسين ويندوز والألعاب، وأكثر من 200 برنامج بضغطة.", l: "كل اللي يحتاجه جهاز جديد أو بطيء في مكان واحد: تحسينات جاهزة، وتثبيت برامجك دفعة وحدة.",
         f: ["تحسينات ويندوز والألعاب جاهزة، تختار اللي تبيه.", "تثبيت أكثر من 200 برنامج دفعة وحدة، وتحديثها كلها.", "إصلاحات ويندوز وتحديثاته بضغطة."] },
       en: { s: "Windows and gaming tweaks, and 200+ apps in one click.", l: "Everything a new or slow PC needs in one place: ready-made tweaks and all your apps installed at once.",
         f: ["Ready Windows and gaming tweaks; pick the ones you want.", "Install 200+ apps in one go, and update them all.", "Windows repairs and updates in one click."] } },
-    { id: "tweak", name: "Nakhla Tweak", repo: "Blazma-Tweak", needs: ["speed", "games"], kind: "script",
+    { id: "tweak", name: "Nakhla Tweak", repo: "nakhla-tweak", needs: ["speed", "games"], kind: "script",
       copy: "irm mr-kateba.github.io/tweak | iex",
       ar: { s: "100 تحسين لويندوز والرام والألعاب، وكل تعديل يرجع.", l: "يفحص جهازك ويقترح التحسينات المناسبة له، وكل تعديل يرجع بضغطة لو ما عجبك.",
         f: ["100 تحسين للأداء والرام والألعاب والخصوصية.", "حذف تطبيقات ويندوز الزايدة وبرامج بدء التشغيل.", "نسخة من القيم الأصلية، فترجع أي تعديل متى ما تبي."] },
       en: { s: "100 reversible tweaks for Windows, RAM and games.", l: "Checks your PC, suggests the tweaks that suit it, and undoes any of them in one click.",
         f: ["100 tweaks for speed, RAM, games and privacy.", "Remove Windows bloat and startup programs.", "Keeps the original values, so any change can be undone."] } },
-    { id: "cyber", name: "Nakhla Cyber", repo: "Blazma-Cyber", needs: ["protect"],
+    { id: "cyber", name: "Nakhla Cyber", repo: "nakhla-cyber", needs: ["protect"],
       ar: { s: "يفحص ملفاتك وتنزيلاتك ويعطيك حكم واضح.", l: "حماية دفاعية بلغة بسيطة: هل هذا الملف آمن؟ وش اللي يشتغل مع ويندوز؟ مين متصل بشبكتك؟",
         f: ["فحص أي ملف أو تنزيل، بحكم واضح بدل الأرقام.", "مراجعة برامج بدء التشغيل والأجهزة على شبكتك.", "فحص أسبوعي تلقائي، ووضع بسيط لأي أحد."] },
       en: { s: "Checks your files and downloads and gives a clear verdict.", l: "Defensive security in plain words: is this file safe, what starts with Windows, who is on your network?",
         f: ["Check any file or download, with a clear verdict instead of numbers.", "Review startup programs and the devices on your network.", "A weekly automatic check, and a simple mode for anyone."] } },
-    { id: "get", name: "Nakhla Get", repo: "Blazma-Get", needs: ["download"],
+    { id: "get", name: "Nakhla Get", repo: "nakhla-get", needs: ["download"],
       ar: { s: "مدير تحميل عربي مجاني، بديل لـ IDM.", l: "يقسم الملف ويحمّل أسرع، ويلقط التحميلات من المتصفح لحاله.",
         f: ["تحميل أسرع بتقسيم الملف، ويكمل لو انقطع النت.", "إضافة لكروم وفايرفوكس تلقط أي تحميل.", "يحمّل الفيديو بالجودة اللي تختارها."] },
       en: { s: "A free download manager, an IDM alternative.", l: "Splits files to download faster and catches downloads from your browser on its own.",
         f: ["Faster downloads by splitting files; resumes after a drop.", "Chrome and Firefox extensions catch every download.", "Saves videos at the quality you pick."] } },
-    { id: "ai", name: "Nakhla AI", repo: "blazma-ai", needs: ["ai"],
+    { id: "ai", name: "Nakhla AI", repo: "nakhla-ai", needs: ["ai"],
       ar: { s: "ذكاء اصطناعي يشتغل على جهازك، بدون اشتراك.", l: "محادثة مع نماذج مفتوحة تشتغل على جهازك، فكلامك وملفاتك ما تطلع منه.",
         f: ["يشتغل بدون إنترنت وبدون اشتراك.", "تسأله عن ملفاتك، وتكلّمه بالصوت.", "يساعدك في البرمجة داخل VS Code."] },
       en: { s: "AI that runs on your own PC, no subscription.", l: "Chat with open models running on your PC, so your words and files never leave it.",

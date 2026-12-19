@@ -2,7 +2,7 @@
 #   irm mr-kateba.github.io/tweak | iex
 #
 # Runs the latest Nakhla Tweak release, so this file never needs updating.
-# Source: https://github.com/mr-kateba/Blazma-Tweak
+# Source: https://github.com/mr-kateba/nakhla-tweak
 
-$releaseUrl = 'https://github.com/mr-kateba/Blazma-Tweak/releases/latest/download/NakhlaTweak.ps1'
+$releaseUrl = 'https://github.com/mr-kateba/nakhla-tweak/releases/latest/download/NakhlaTweak.ps1'
 & ([ScriptBlock]::Create((Invoke-RestMethod -Uri $releaseUrl))) @args
