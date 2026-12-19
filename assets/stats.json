@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-18",
-   "downloads": 95,
+   "downloads": 96,
    "file": "Nakhla-AI-Setup-1.2.0.exe",
    "hasRelease": true,
    "repo": "blazma-ai",
@@ -47,7 +47,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 32,
+   "downloads": 34,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "Blazma-Tweak",
