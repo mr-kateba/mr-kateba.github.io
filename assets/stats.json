@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-18",
-   "downloads": 96,
+   "downloads": 98,
    "file": "Nakhla-AI-Setup-1.2.0.exe",
    "hasRelease": true,
    "repo": "nakhla-ai",
@@ -11,7 +11,7 @@
   },
   "boost": {
    "date": "2026-12-02",
-   "downloads": 102,
+   "downloads": 105,
    "file": "NakhlaBoost.zip",
    "hasRelease": true,
    "repo": "nakhla-boost",
@@ -20,7 +20,7 @@
   },
   "cyber": {
    "date": "2026-12-03",
-   "downloads": 69,
+   "downloads": 70,
    "file": "Nakhla-Cyber-2.0.2-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-cyber",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 120,
+   "downloads": 121,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "nakhla-get",
@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-05",
-   "downloads": 28,
+   "downloads": 29,
    "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
@@ -47,7 +47,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 34,
+   "downloads": 38,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "nakhla-tweak",
