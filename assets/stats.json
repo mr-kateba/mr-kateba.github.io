@@ -1,13 +1,13 @@
 {
  "tools": {
   "ai": {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "downloads": 98,
-   "file": "Nakhla-AI-Setup-1.2.0.exe",
+   "file": "Nakhla-AI-Setup-2.0.0.exe",
    "hasRelease": true,
    "repo": "nakhla-ai",
-   "url": "https://github.com/mr-kateba/nakhla-ai/releases/download/v1.2.0/Nakhla-AI-Setup-1.2.0.exe",
-   "version": "v1.2.0"
+   "url": "https://github.com/mr-kateba/nakhla-ai/releases/download/v2.0.0/Nakhla-AI-Setup-2.0.0.exe",
+   "version": "v2.0.0"
   },
   "boost": {
    "date": "2026-12-02",
