@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-22",
-   "downloads": 210,
+   "downloads": 215,
    "file": "Nakhla-AI-Setup-2.0.4.exe",
    "hasRelease": true,
    "repo": "nakhla-ai",
@@ -11,7 +11,7 @@
   },
   "boost": {
    "date": "2026-12-02",
-   "downloads": 105,
+   "downloads": 106,
    "file": "NakhlaBoost.zip",
    "hasRelease": true,
    "repo": "nakhla-boost",
@@ -29,7 +29,7 @@
   },
   "get": {
    "date": "2026-12-02",
-   "downloads": 121,
+   "downloads": 127,
    "file": "NakhlaGet-Setup-1.4.0.exe",
    "hasRelease": true,
    "repo": "nakhla-get",
@@ -47,7 +47,7 @@
   },
   "tweak": {
    "date": "2026-12-02",
-   "downloads": 38,
+   "downloads": 39,
    "file": "NakhlaTweak.ps1",
    "hasRelease": true,
    "repo": "nakhla-tweak",
