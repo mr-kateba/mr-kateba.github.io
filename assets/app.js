@@ -21,6 +21,11 @@
         f: ["100 تحسين للأداء والرام والألعاب والخصوصية.", "حذف تطبيقات ويندوز الزايدة وبرامج بدء التشغيل.", "نسخة من القيم الأصلية، فترجع أي تعديل متى ما تبي."] },
       en: { s: "100 reversible tweaks for Windows, RAM and games.", l: "Checks your PC, suggests the tweaks that suit it, and undoes any of them in one click.",
         f: ["100 tweaks for speed, RAM, games and privacy.", "Remove Windows bloat and startup programs.", "Keeps the original values, so any change can be undone."] } },
+    { id: "task", name: "Nakhla Task", repo: "nakhla-task", needs: ["watch", "speed"],
+      ar: { s: "مدير مهام خفيف، يوريك وش يستهلك جهازك.", l: "بديل عربي لمدير مهام ويندوز: يوريك أي برنامج يستهلك المعالج والرام والنت، وتقفله أو تتحكم فيه من مكانه.",
+        f: ["العمليات والخدمات وبرامج بدء التشغيل والاتصالات في مكان واحد.", "رسوم حيّة للمعالج والرام والأقراص والشبكة وكرت الشاشة.", "سجل ترجع له وتعرف وش كان يستهلك جهازك."] },
+      en: { s: "A light task manager that shows what your PC is doing.", l: "An alternative to the Windows Task Manager: see which program uses your CPU, memory and network, and close or control it on the spot.",
+        f: ["Processes, services, startup apps and connections in one place.", "Live charts for CPU, memory, disks, network and GPU.", "A history you can go back to, to see what was using your PC."] } },
     { id: "cyber", name: "Nakhla Cyber", repo: "nakhla-cyber", needs: ["protect"],
       ar: { s: "يفحص ملفاتك وتنزيلاتك ويعطيك حكم واضح.", l: "حماية دفاعية بلغة بسيطة: هل هذا الملف آمن؟ وش اللي يشتغل مع ويندوز؟ مين متصل بشبكتك؟",
         f: ["فحص أي ملف أو تنزيل، بحكم واضح بدل الأرقام.", "مراجعة برامج بدء التشغيل والأجهزة على شبكتك.", "فحص أسبوعي تلقائي، ووضع بسيط لأي أحد."] },
@@ -43,7 +48,7 @@
         f: ["Motion capture from a normal video, no suit or sensors.", "Edit the motion on your character; export GLB, BVH and FBX for Unity, Unreal and Blender.", "The engine is set up on first run (about 35 GB)."] } }
   ];
 
-  var NEEDS = ["all", "speed", "games", "protect", "download", "ai", "anim"];
+  var NEEDS = ["all", "speed", "games", "watch", "protect", "download", "ai", "anim"];
 
   var TEXT = {
     ar: {
@@ -51,13 +56,13 @@
       "nav.start": "ابدأ", "nav.tools": "الأدوات", "nav.about": "عني",
       "hero.eyebrow": "عائلة أدوات ويندوز من kateba",
       "hero.title": "أدوات ويندوز <em>بالعربي</em>، مجانية ومفتوحة المصدر.",
-      "hero.lead": "ست أدوات تسرّع جهازك وتحميه، وتحمّل أسرع، وتشغّل الذكاء الاصطناعي عندك، وتحرّك شخصيات ثلاثية الأبعاد. بدون حسابات ولا إعلانات ولا تتبع.",
+      "hero.lead": "سبع أدوات تسرّع جهازك وتراقبه وتحميه، وتحمّل أسرع، وتشغّل الذكاء الاصطناعي عندك، وتحرّك شخصيات ثلاثية الأبعاد. بدون حسابات ولا إعلانات ولا تتبع.",
       "hero.get": "حمّل نخلة", "hero.browse": "وش الأدوات؟", "bar.get": "حمّل",
       note: "لويندوز 10 و11 · مجاني", noteV: "الإصدار",
-      "demo.title": "المكتبة", "demo.sub": "6 أدوات",
+      "demo.title": "المكتبة", "demo.sub": "7 أدوات",
       demoCap: { idle: "هذا نخلة: تختار الأداة وتضغط تثبيت.", busy: "ينزّل {t} ويتأكد من بصمته قبل التثبيت…", done: "جاهز. ويتحدّث لحاله بعدين." },
       btn: { install: "تثبيت", run: "تشغيل", done: "مثبّت" },
-      f: [["6", "أدوات"], ["+{d}", "تحميل"], ["100%", "مفتوحة المصدر"], ["0", "تكلفة، كلها مجانية"]],
+      f: [["7", "أدوات"], ["+{d}", "تحميل"], ["100%", "مفتوحة المصدر"], ["0", "تكلفة، كلها مجانية"]],
       "start.title": "تبدأ في دقيقة", "start.sub": "ثلاث خطوات، وما تحتاج حساب.",
       steps: [
         ["حمّل نخلة", "برنامج صغير تثبّت منه كل الأدوات."],
@@ -66,7 +71,7 @@
       ],
       alt: "<b>تبي تسرّع جهازك الحين بدون تثبيت؟</b> افتح PowerShell كمسؤول والصق هذا الأمر:",
       "tools.title": "وش تبي تسوي؟", "tools.sub": "اختر اللي تحتاجه ونقول لك أي أداة تناسبك.",
-      need: { all: "كل الأدوات", speed: "أسرّع جهازي", games: "أحسّن الألعاب", protect: "أحمي جهازي", download: "أحمّل ملفات وفيديو", ai: "ذكاء اصطناعي", anim: "أحرّك شخصيات 3D" },
+      need: { all: "كل الأدوات", speed: "أسرّع جهازي", games: "أحسّن الألعاب", watch: "أراقب جهازي", protect: "أحمي جهازي", download: "أحمّل ملفات وفيديو", ai: "ذكاء اصطناعي", anim: "أحرّك شخصيات 3D" },
       viaLauncher: "ثبّتها من نخلة", direct: "تحميل مباشر", page: "صفحة GitHub", copy: "نسخ",
       scriptHint: "ما تحتاج تثبيت: تشتغل من الأمر، أو من نخلة بضغطة.",
       appHint: "أو ثبّتها من نخلة وتتحدّث لحالها.",
@@ -100,13 +105,13 @@
       "nav.start": "Start", "nav.tools": "Tools", "nav.about": "About",
       "hero.eyebrow": "A family of Windows tools by kateba",
       "hero.title": "Windows tools in <em>Arabic</em>, free and open source.",
-      "hero.lead": "Six tools to speed up and protect your PC, download faster, run AI on your own machine, and animate 3D characters. No accounts, ads or tracking.",
+      "hero.lead": "Seven tools to speed up, monitor and protect your PC, download faster, run AI on your own machine, and animate 3D characters. No accounts, ads or tracking.",
       "hero.get": "Get Nakhla", "hero.browse": "See the tools", "bar.get": "Download",
       note: "Windows 10 and 11 · free", noteV: "version",
-      "demo.title": "Library", "demo.sub": "6 tools",
+      "demo.title": "Library", "demo.sub": "7 tools",
       demoCap: { idle: "This is Nakhla: pick a tool and press Install.", busy: "Downloading {t} and checking its fingerprint…", done: "Ready. It keeps itself up to date." },
       btn: { install: "Install", run: "Run", done: "Installed" },
-      f: [["6", "tools"], ["{d}+", "downloads"], ["100%", "open source"], ["0", "cost, all free"]],
+      f: [["7", "tools"], ["{d}+", "downloads"], ["100%", "open source"], ["0", "cost, all free"]],
       "start.title": "Start in a minute", "start.sub": "Three steps, no account.",
       steps: [
         ["Get Nakhla", "A small app you install every tool from."],
@@ -115,7 +120,7 @@
       ],
       alt: "<b>Want a faster PC right now, without installing anything?</b> Open PowerShell as admin and paste:",
       "tools.title": "What do you want to do?", "tools.sub": "Pick what you need and we'll show the tool for it.",
-      need: { all: "All tools", speed: "Speed up my PC", games: "Better gaming", protect: "Protect my PC", download: "Download files and video", ai: "AI", anim: "Animate 3D characters" },
+      need: { all: "All tools", speed: "Speed up my PC", games: "Better gaming", watch: "Watch my PC", protect: "Protect my PC", download: "Download files and video", ai: "AI", anim: "Animate 3D characters" },
       viaLauncher: "Install with Nakhla", direct: "Direct download", page: "GitHub page", copy: "Copy",
       scriptHint: "Nothing to install: run it from the command, or from Nakhla in one click.",
       appHint: "Or install it from Nakhla and it updates itself.",
@@ -194,7 +199,7 @@
   function launcherUrl() { return (launcher && launcher.url) || RELEASES; }
 
   /* ---------- the launcher demo in the hero ---------- */
-  var demo = { state: { ai: "done", boost: "run", tweak: "run", get: "install", cyber: "install", motion: "install" }, busy: null, pct: 0, cap: "idle", timer: 0 };
+  var demo = { state: { ai: "done", boost: "run", tweak: "run", get: "install", cyber: "install", task: "install", motion: "install" }, busy: null, pct: 0, cap: "idle", timer: 0 };
   function btnHtml(id) {
     var s = demo.state[id], b = T("btn");
     if (s === "busy") return '<span class="fill" style="width:' + demo.pct + '%"></span><span class="pct">' + demo.pct + "%</span>";
@@ -206,7 +211,7 @@
     $("demo-title").textContent = T("demo.title"); $("demo-sub").textContent = T("demo.sub");
     var ul = $("demo-list");
     if (!ul.children.length) {
-      ["ai", "boost", "tweak", "get", "cyber", "motion"].forEach(function (id) {
+      ["ai", "boost", "tweak", "get", "cyber", "task", "motion"].forEach(function (id) {
         var li = el("li"); li.dataset.id = id;
         li.innerHTML = '<img src="logos/' + id + '.svg?v=2" alt=""><div><div class="wn"></div><div class="wd"></div></div><div class="wb"></div>';
         li.onclick = function () { pick(id, true); };

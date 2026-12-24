@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-24",
+    "ar": "أداة جديدة: Nakhla Task، مدير مهام خفيف لويندوز بالعربي، يوريك وش يستهلك جهازك.",
+    "en": "New tool: Nakhla Task, a light Windows task manager that shows what your PC is doing.",
+    "url": "https://github.com/mr-kateba/nakhla-task"
+  },
+  {
     "date": "2026-12-02",
     "ar": "صدرت نسخ نخلة: Cyber 2.0 (أخف وأقل إنذارات كاذبة وتحديث من داخل البرنامج)، وAI 1.1، وGet 1.4، وTweak 0.3، وBoost، واللانشر 0.5.1. العائلة صارت خمس أدوات.",
     "en": "Nakhla releases are out: Cyber 2.0 (lighter, fewer false alarms, in-app updates), AI 1.1, Get 1.4, Tweak 0.3, Boost, and launcher 0.5.1. The family is now five tools.",

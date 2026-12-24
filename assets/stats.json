@@ -2,7 +2,7 @@
  "tools": {
   "ai": {
    "date": "2026-12-22",
-   "downloads": 216,
+   "downloads": 218,
    "file": "Nakhla-AI-Setup-2.0.4.exe",
    "hasRelease": true,
    "repo": "nakhla-ai",
@@ -44,6 +44,15 @@
    "repo": "nakhla-motion-releases",
    "url": "https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.3.0/Nakhla-Motion-0.3.0-x64-setup.exe",
    "version": "v0.3.0"
+  },
+  "task": {
+   "date": "2026-12-24",
+   "downloads": 3,
+   "file": "Nakhla-Task_1.0.0_x64-setup.exe",
+   "hasRelease": true,
+   "repo": "nakhla-task",
+   "url": "https://github.com/mr-kateba/nakhla-task/releases/download/v1.0.0/Nakhla-Task_1.0.0_x64-setup.exe",
+   "version": "v1.0.0"
   },
   "tweak": {
    "date": "2026-12-02",
