@@ -54,15 +54,7 @@
     ar: {
       brand: "نخلة", lang: "English",
       "nav.start": "ابدأ", "nav.tools": "الأدوات", "nav.about": "عني",
-      "hero.eyebrow": "عائلة أدوات ويندوز من kateba",
-      "hero.title": "أدوات ويندوز <em>بالعربي</em>، مجانية ومفتوحة المصدر.",
-      "hero.lead": "سبع أدوات تسرّع جهازك وتراقبه وتحميه، وتحمّل أسرع، وتشغّل الذكاء الاصطناعي عندك، وتحرّك شخصيات ثلاثية الأبعاد. بدون حسابات ولا إعلانات ولا تتبع.",
-      "hero.get": "حمّل نخلة", "hero.browse": "وش الأدوات؟", "bar.get": "حمّل",
-      note: "لويندوز 10 و11 · مجاني", noteV: "الإصدار",
-      "demo.title": "المكتبة", "demo.sub": "7 أدوات",
-      demoCap: { idle: "هذا نخلة: تختار الأداة وتضغط تثبيت.", busy: "ينزّل {t} ويتأكد من بصمته قبل التثبيت…", done: "جاهز. ويتحدّث لحاله بعدين." },
-      btn: { install: "تثبيت", run: "تشغيل", done: "مثبّت" },
-      f: [["7", "أدوات"], ["+{d}", "تحميل"], ["100%", "مفتوحة المصدر"], ["0", "تكلفة، كلها مجانية"]],
+      "hero.get": "حمّل نخلة", "bar.get": "حمّل",
       "start.title": "تبدأ في دقيقة", "start.sub": "ثلاث خطوات، وما تحتاج حساب.",
       steps: [
         ["حمّل نخلة", "برنامج صغير تثبّت منه كل الأدوات."],
@@ -103,15 +95,7 @@
     en: {
       brand: "Nakhla", lang: "العربية",
       "nav.start": "Start", "nav.tools": "Tools", "nav.about": "About",
-      "hero.eyebrow": "A family of Windows tools by kateba",
-      "hero.title": "Windows tools in <em>Arabic</em>, free and open source.",
-      "hero.lead": "Seven tools to speed up, monitor and protect your PC, download faster, run AI on your own machine, and animate 3D characters. No accounts, ads or tracking.",
-      "hero.get": "Get Nakhla", "hero.browse": "See the tools", "bar.get": "Download",
-      note: "Windows 10 and 11 · free", noteV: "version",
-      "demo.title": "Library", "demo.sub": "7 tools",
-      demoCap: { idle: "This is Nakhla: pick a tool and press Install.", busy: "Downloading {t} and checking its fingerprint…", done: "Ready. It keeps itself up to date." },
-      btn: { install: "Install", run: "Run", done: "Installed" },
-      f: [["7", "tools"], ["{d}+", "downloads"], ["100%", "open source"], ["0", "cost, all free"]],
+      "hero.get": "Get Nakhla", "bar.get": "Download",
       "start.title": "Start in a minute", "start.sub": "Three steps, no account.",
       steps: [
         ["Get Nakhla", "A small app you install every tool from."],
@@ -198,58 +182,8 @@
   function ver(s) { return s.version ? esc(s.version.replace(/^v/, "")) : ""; }
   function launcherUrl() { return (launcher && launcher.url) || RELEASES; }
 
-  /* ---------- the launcher demo in the hero ---------- */
-  var demo = { state: { ai: "done", boost: "run", tweak: "run", get: "install", cyber: "install", task: "install", motion: "install" }, busy: null, pct: 0, cap: "idle", timer: 0 };
-  function btnHtml(id) {
-    var s = demo.state[id], b = T("btn");
-    if (s === "busy") return '<span class="fill" style="width:' + demo.pct + '%"></span><span class="pct">' + demo.pct + "%</span>";
-    if (s === "done") return ICON.ok + "<span>" + b.done + "</span>";
-    if (s === "run") return ICON.play + "<span>" + b.run + "</span>";
-    return ICON.down + "<span>" + b.install + "</span>";
-  }
-  function drawDemo() {
-    $("demo-title").textContent = T("demo.title"); $("demo-sub").textContent = T("demo.sub");
-    var ul = $("demo-list");
-    if (!ul.children.length) {
-      ["ai", "boost", "tweak", "get", "cyber", "task", "motion"].forEach(function (id) {
-        var li = el("li"); li.dataset.id = id;
-        li.innerHTML = '<img src="logos/' + id + '.svg?v=2" alt=""><div><div class="wn"></div><div class="wd"></div></div><div class="wb"></div>';
-        li.onclick = function () { pick(id, true); };
-        ul.appendChild(li);
-      });
-    }
-    Array.prototype.forEach.call(ul.children, function (li) {
-      var t = tool(li.dataset.id), s = demo.state[t.id];
-      li.querySelector(".wn").textContent = t.name; li.querySelector(".wd").textContent = t[lang].s;
-      var wb = li.querySelector(".wb"); wb.className = "wb" + (s === "done" ? " done" : s === "busy" ? " busy" : ""); wb.innerHTML = btnHtml(t.id);
-    });
-    var c = T("demoCap")[demo.cap];
-    $("demo-cap").textContent = demo.busy ? c.replace("{t}", tool(demo.busy).name) : c;
-  }
-  function runDemo() {
-    if (reduce) return;
-    var order = ["cyber", "get"], i = 0;
-    function next() {
-      if (i >= order.length) {
-        demo.cap = "done"; drawDemo();
-        demo.timer = setTimeout(function () { order.forEach(function (id) { demo.state[id] = "install"; }); demo.cap = "idle"; drawDemo(); i = 0; demo.timer = setTimeout(next, 2600); }, 3800);
-        return;
-      }
-      var id = order[i++]; demo.busy = id; demo.state[id] = "busy"; demo.pct = 0; demo.cap = "busy"; drawDemo();
-      var iv = setInterval(function () {
-        demo.pct = Math.min(100, demo.pct + 3 + Math.round(Math.random() * 5)); drawDemo();
-        if (demo.pct >= 100) { clearInterval(iv); demo.state[id] = "done"; demo.busy = null; demo.cap = "done"; drawDemo(); demo.timer = setTimeout(next, 1400); }
-      }, 70);
-    }
-    demo.timer = setTimeout(next, 1800);
-  }
-
   /* ---------- the tool chooser ---------- */
   function fits(t) { return need === "all" || t.needs.indexOf(need) >= 0; }
-  function pick(id, scroll) {
-    picked = id; drawTools();
-    if (scroll) $("tools").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
-  }
   function drawTools() {
     var nb = $("needs"); nb.textContent = "";
     NEEDS.forEach(function (n) {
@@ -266,7 +200,7 @@
     var ul = $("tlist"); ul.textContent = "";
     TOOLS.forEach(function (t) {
       var s = st(t.id), li = el("li", (t.id === picked ? "on" : "") + (fits(t) ? "" : " dim"));
-      li.innerHTML = '<img src="logos/' + t.id + '.svg?v=2" alt="" loading="lazy"><div><div class="tl-name">' + esc(t.name) +
+      li.innerHTML = '<img src="logos/' + t.id + '.svg?v=4" alt="" loading="lazy"><div><div class="tl-name">' + esc(t.name) +
         '</div><div class="tl-desc">' + esc(t[lang].s) + '</div></div><span class="tl-v">' + (s.version ? "v" + ver(s) : "") + "</span>";
       li.tabIndex = 0; li.setAttribute("role", "button");
       li.onclick = function () { picked = t.id; drawTools(); if (innerWidth < 1000) $("detail").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); };
@@ -278,7 +212,7 @@
     var meta = [];
     if (s.version) meta.push(T("version") + ' <b class="ltr">' + ver(s) + "</b>");
     if (s.downloads >= 50) meta.push(num(s.downloads) + " " + T("downloads"));
-    d.appendChild(el("div", "d-head", '<img src="logos/' + t.id + '.svg?v=2" alt=""><div><h3>' + esc(t.name) + '</h3><div class="d-meta">' + meta.join(" · ") + "</div></div>"));
+    d.appendChild(el("div", "d-head", '<img src="logos/' + t.id + '.svg?v=4" alt=""><div><h3>' + esc(t.name) + '</h3><div class="d-meta">' + meta.join(" · ") + "</div></div>"));
     d.appendChild(el("p", "d-lead", esc(t[lang].l)));
     d.appendChild(el("ul", "d-list", t[lang].f.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("")));
     var get = el("div", "d-get");
@@ -307,17 +241,8 @@
     $("lang").textContent = T("lang");
     document.querySelectorAll("[data-i18n]").forEach(function (n) { n.innerHTML = T(n.dataset.i18n); });
 
-    var gl = $("get-launcher"); gl.href = launcherUrl(); gl.innerHTML = ICON.down + "<span>" + T("hero.get") + "</span>";
     var bg = $("bar-get"); bg.href = launcherUrl(); bg.innerHTML = ICON.down + "<span>" + T("bar.get") + "</span>";
-    var note = T("note");
-    if (launcher && launcher.version) note += " · " + T("noteV") + ' <b class="ltr">' + esc(launcher.version) + "</b>";
-    if (launcher && launcher.size) note += ' · <span class="ltr">' + Math.max(1, Math.round(launcher.size / 1048576)) + " MB</span>";
-    $("cta-note").innerHTML = note;
-
-    var total = 0; TOOLS.forEach(function (t) { total += st(t.id).downloads || 0; });
-    var dTxt = total >= 100 ? num(Math.floor(total / 50) * 50) : "";
-    $("facts").innerHTML = T("f").filter(function (f) { return f[0].indexOf("{d}") < 0 || dTxt; })
-      .map(function (f) { return "<li><b>" + f[0].replace("{d}", dTxt) + "</b><span>" + f[1] + "</span></li>"; }).join("");
+    window.NakhlaGame(lang, launcherUrl());
 
     var steps = $("steps"); steps.textContent = "";
     T("steps").forEach(function (s, i) {
@@ -333,19 +258,19 @@
     $("about-text").innerHTML = T("about").map(function (p) { return "<p>" + p + "</p>"; }).join("");
     $("faq").innerHTML = T("faq").map(function (q) { return "<details><summary>" + q[0] + "</summary><p>" + q[1] + "</p></details>"; }).join("");
 
-    drawDemo(); drawTools();
+    drawTools();
   }
 
   var links = document.querySelectorAll(".links a");
   function onScroll() {
     var cur = null;
-    ["start", "tools", "about"].forEach(function (id) { var s = $(id); if (s && s.getBoundingClientRect().top < innerHeight * 0.4) cur = id; });
+    ["tools", "start", "about"].forEach(function (id) { var s = $(id); if (s && s.getBoundingClientRect().top < innerHeight * 0.4) cur = id; });
     links.forEach(function (l) { l.classList.toggle("on", l.getAttribute("href") === "#" + cur); });
   }
   addEventListener("scroll", onScroll, { passive: true });
 
   $("lang").onclick = function () { lang = lang === "ar" ? "en" : "ar"; try { localStorage.setItem("kateba.lang", lang); } catch (_) {} render(); };
-  render(); onScroll(); runDemo();
+  render(); onScroll();
   fetch("assets/stats.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { stats = d; render(); }).catch(function () {});
   // A direct link to the newest launcher installer (falls back to the releases page).
   fetch(LAUNCHER_API).then(function (r) { return r.ok ? r.json() : null; }).then(function (r) {

@@ -4,40 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>نخلة — أدوات ويندوز عربية مجانية</title>
-<meta name="description" content="نخلة: عائلة أدوات ويندوز عربية مجانية ومفتوحة المصدر من kateba. Nakhla Boost وTweak وGet وCyber وAI، ولانشر واحد يثبّتها كلها.">
+<meta name="description" content="نخلة: عائلة أدوات ويندوز عربية مجانية ومفتوحة المصدر من kateba. Nakhla Boost وTweak وTask وGet وCyber وAI وMotion، ولانشر واحد يثبّتها كلها.">
 <meta name="author" content="kateba (mr-kateba)">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#17120E">
 <link rel="canonical" href="https://mr-kateba.github.io/">
-<link rel="icon" href="assets/icon.svg?v=3" type="image/svg+xml">
-<link rel="icon" href="assets/icon-192.png?v=3" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/icon-192.png?v=3">
-<link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="icon" href="assets/icon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png?v=4" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-192.png?v=4">
+<link rel="manifest" href="manifest.webmanifest?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="نخلة · Nakhla">
 <meta property="og:title" content="نخلة — أدوات ويندوز عربية مجانية">
 <meta property="og:description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر، بدون حسابات وبدون تتبع.">
 <meta property="og:url" content="https://mr-kateba.github.io/">
-<meta property="og:image" content="https://mr-kateba.github.io/assets/og-nakhla.png">
+<meta property="og:image" content="https://mr-kateba.github.io/assets/og-keys.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="نخلة — أدوات ويندوز عربية مجانية">
 <meta name="twitter:description" content="أدوات ويندوز عربية مجانية ومفتوحة المصدر، بدون حسابات وبدون تتبع.">
-<meta name="twitter:image" content="https://mr-kateba.github.io/assets/og-nakhla.png">
-<link rel="preload" href="assets/fonts/readex-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=202612022330">
+<meta name="twitter:image" content="https://mr-kateba.github.io/assets/og-keys.png">
+<link rel="preload" href="assets/fonts/rubik-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=202612242200">
 </head>
 <body>
 
 <header class="bar" id="bar">
   <a class="brand" href="#top" aria-label="Nakhla">
-    <img src="logos/nakhla.svg?v=3" alt="">
-    <span class="wm"><b data-i18n="brand"></b><small>NAKHLA</small></span>
+    <img src="logos/nakhla.svg?v=4" alt="">
+    <b data-i18n="brand"></b>
   </a>
   <nav class="links">
-    <a href="#start" data-i18n="nav.start"></a>
     <a href="#tools" data-i18n="nav.tools"></a>
+    <a href="#start" data-i18n="nav.start"></a>
     <a href="#about" data-i18n="nav.about"></a>
   </nav>
   <a class="btn sm bar-get" id="bar-get" target="_blank" rel="noopener"></a>
@@ -46,40 +46,12 @@
 
 <main>
   <section class="hero" id="top">
-    <div class="hero-text">
-      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
-      <h1 data-i18n="hero.title"></h1>
-      <p class="lead" data-i18n="hero.lead"></p>
-      <div class="cta">
-        <a class="btn primary big" id="get-launcher" target="_blank" rel="noopener"></a>
-        <a class="btn big" href="#tools" data-i18n="hero.browse"></a>
-      </div>
-      <p class="cta-note" id="cta-note"></p>
+    <div class="pc" id="pc">
+      <div class="say"><h1 id="h1">جهازك تعبان.</h1><p id="p1">صلّحه بنفسك. اضغط من 1 إلى 7 على كيبوردك، أو على الأزرار تحت.</p></div>
+      <div class="fill" aria-hidden="true"><div class="say"><div class="h" id="h2"></div><p id="p2"></p></div></div>
+      <div id="ws" aria-hidden="true"></div>
     </div>
-
-    <div class="demo" id="demo" aria-hidden="true">
-      <div class="win">
-        <div class="win-bar">
-          <span class="win-title"><img src="logos/nakhla.svg?v=3" alt=""><b>Nakhla</b></span>
-          <span class="win-ctl"><i></i><i></i><i></i></span>
-        </div>
-        <div class="win-body">
-          <div class="win-head"><b id="demo-title"></b><span id="demo-sub"></span></div>
-          <ul class="win-list" id="demo-list"></ul>
-        </div>
-      </div>
-      <p class="demo-cap" id="demo-cap"></p>
-    </div>
-
-    <ul class="facts" id="facts"></ul>
-  </section>
-
-  <section class="sec" id="start">
-    <header class="sec-head">
-      <h2 data-i18n="start.title"></h2>
-      <p data-i18n="start.sub"></p>
-    </header>
-    <ol class="steps" id="steps"></ol>
+    <div class="kb"><p class="tip" id="tip" aria-live="polite"></p><div class="keys" id="keys"></div></div>
   </section>
 
   <section class="sec" id="tools">
@@ -92,6 +64,14 @@
       <ul class="tlist" id="tlist"></ul>
       <article class="detail" id="detail" aria-live="polite"></article>
     </div>
+  </section>
+
+  <section class="sec" id="start">
+    <header class="sec-head">
+      <h2 data-i18n="start.title"></h2>
+      <p data-i18n="start.sub"></p>
+    </header>
+    <ol class="steps" id="steps"></ol>
   </section>
 
   <section class="sec" id="why">
@@ -115,10 +95,11 @@
 </main>
 
 <footer class="foot">
-  <span class="mark"><img src="logos/nakhla.svg?v=3" alt=""><b data-i18n="brand"></b></span>
+  <span class="mark"><img src="logos/nakhla.svg?v=4" alt=""><b data-i18n="brand"></b></span>
   <p><span data-i18n="foot"></span> · <a href="https://github.com/mr-kateba" target="_blank" rel="noopener"><bdi>GitHub</bdi></a></p>
 </footer>
 
-<script src="assets/app.js?v=202612022330"></script>
+<script src="assets/game.js?v=202612242200"></script>
+<script src="assets/app.js?v=202612242200"></script>
 </body>
 </html>
