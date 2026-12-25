@@ -38,7 +38,7 @@
   },
   "motion": {
    "date": "2026-12-05",
-   "downloads": 29,
+   "downloads": 30,
    "file": "Nakhla-Motion-0.3.0-x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-motion-releases",
@@ -47,7 +47,7 @@
   },
   "task": {
    "date": "2026-12-24",
-   "downloads": 3,
+   "downloads": 12,
    "file": "Nakhla-Task_1.0.0_x64-setup.exe",
    "hasRelease": true,
    "repo": "nakhla-task",
